@@ -12,8 +12,23 @@ I am a Data Science student, with a focus in life science, at Oregon State Unive
 - Career & Self-Development (in progress)
 
 ## DS Career Goals
-Technology is the main DS skill that I would like to improve, and I am just starting an undergraduate research project which will help with that. I will be mentored by a professor for the project which involves defining the research problem, collecting data sets, and creating an interactive dashboard with visualizations of the data sets. The topic I have chosen examines the connection between data centers and public health issues in the area where the centers are. This project will allow me to grow my technology and research skills which will get me one step closer to the field I want to go into. I will also be able to improve on skills like teamwork, communication, and equity and inclusion. 
+My goal is to get an internship at OHSU in Biomedical Informatics & Data Science for the summer of 2028. The internship would allow me to apply my interest in biostatistics that has been developed through a personal connection with the field of Public Health as well as from listening to our guest panelist Amber Laurie, who is a Biostatistician at OHSU. The internship would also allow me to build on my current skills of critical thinking, teamwork, and equity & inclusion.
+
+Timeline:
+
+0-3 months: Research the program and find out any required or preferred qualifications. If needed, reach out to the program contact, Kate Fultz Hollis. Create a detailed plan of things to complete prior to applying. I’ll know I’ve hit this milestone when I have a clear understanding of what I need to complete in order to be a good candidate for the internship.
+
+3-14 months: Register for and complete any needed or recommended classes during Spring 27’, Fall 27’, Winter 27’, and Spring 28’ terms. Update portfolio to include my URSA project and any class/personal projects that are applicable. I’ll know I’ve hit this milestone when I have completed my URSA project and updated my portfolio to reflect that. I will also have a concrete plan of classes to take until Spring 2028. 
+
+12-18 months: Submit application and complete any appropriate follow-ups. Application due 1/29/28. I’ll know I’ve hit this milestone when my application is submitted, and I feel good about any next steps I need to take. 
+
+Connections to Coursework:
+
+This internship would allow me to build on the skills needed for a career in data science, based on the NACE competencies and the skills that I identified in the Module 3 (job posting analysis) and Module 5 (skills self-reflection) assignments. These skills include experience with data sets, teamwork, technology, ethics, professionalism, and communication. The program builds skills in these areas by participating in research under supervision of a mentor. It also includes didactic classes, a health data ethics seminar, and a weekly informatics research conference. 
+The original career goal that I made for our Portfolio assignment (modules 7-9) helped me create this goal and is intertwined into this larger goal. I said I wanted to build my technology skills through my URSA project. Building these skills with this project will help me complete my second milestone by giving me something to add to my current portfolio. The internship will also help me build on these technology skills, so these goals go hand in hand.   
 
 ## Projects
 Undergraduate Research Project - in progress
+
+This project will give me the opportunity to examine the relationship between data centers and public health issues like air, water, and light pollution. The final portion of the project will be to compile visualizations of the datasets into an interactive dashboard on Tableau. 
 
