@@ -8,6 +8,8 @@ I am a Data Science student, with a focus in life science, at Oregon State Unive
 - Problem Solving
 - Teamwork
 - Curiosity
+- Technology (in progress)
+- Career & Self-Development (in progress)
 
 ## DS Career Goals
 Technology is the main DS skill that I would like to improve, and I am just starting an undergraduate research project which will help with that. I will be mentored by a professor for the project which involves defining the research problem, collecting data sets, and creating an interactive dashboard with visualizations of the data sets. The topic I have chosen examines the connection between data centers and public health issues in the area where the centers are. This project will allow me to grow my technology and research skills which will get me one step closer to the field I want to go into. I will also be able to improve on skills like teamwork, communication, and equity and inclusion. 
